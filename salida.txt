@@ -1,0 +1,28 @@
+trabajando en /tmp/tmpnlk9p_u7
+sobrescribir tx 8 omitidas 0 estados 213 32s
+    control {'CORRECTO': 88}
+    G1 {'CORRUPTO': 14, 'MAL_SIN_SENALES': 10, 'NO_ARRANCA': 4, 'CORRECTO': 4}
+    G2 {'CORRUPTO': 12, 'CORRECTO': 14, 'MAL_SIN_SENALES': 6}
+    G3 {'COMMIT_PERDIDO': 14, 'CORRUPTO': 12, 'MAL_SIN_SENALES': 6}
+    G4 {'CORRUPTO': 10, 'NO_ARRANCA': 8, 'CORRECTO': 4, 'MAL_SIN_SENALES': 7}
+directorios tx 4 omitidas 0 estados 389 159s
+    control {'CORRECTO': 148}
+    G1 {'NO_ARRANCA': 42, 'CORRUPTO': 24, 'CORRECTO': 2}
+    G2 {'CORRUPTO': 60, 'CORRECTO': 8}
+    G3 {'COMMIT_PERDIDO': 8, 'CORRUPTO': 60}
+    G4 {'CORRUPTO': 16, 'NO_ARRANCA': 20, 'CORRECTO': 1}
+enlaces tx 2 omitidas 0 estados 131 25s
+    control {'CORRECTO': 50}
+    G1 {'NO_ARRANCA': 7, 'CORRUPTO': 14, 'CORRECTO': 1}
+    G2 {'CORRUPTO': 16, 'CORRECTO': 6}
+    G3 {'COMMIT_PERDIDO': 4, 'CORRUPTO': 16, 'CORRECTO': 2}
+    G4 {'CORRUPTO': 12, 'CORRECTO': 3}
+archivo_grande tx 31 omitidas 0 estados 1892 382s
+    control {'CORRECTO': 695}
+    G1 {'CORRECTO': 5, 'CORRUPTO': 178, 'NO_ARRANCA': 56, 'MAL_SIN_SENALES': 62}
+    G2 {'CORRUPTO': 148, 'CORRECTO': 99, 'MAL_SIN_SENALES': 54}
+    G3 {'COMMIT_PERDIDO': 98, 'CORRUPTO': 148, 'CORRECTO': 1, 'MAL_SIN_SENALES': 54}
+    G4 {'NO_ARRANCA': 135, 'CORRUPTO': 28, 'MAL_SIN_SENALES': 20, 'CORRECTO': 111}
+verificador: detecta 11 de 11
+caidas reales: 30 | correctas 30 | con log pendiente 7 | puntos distintos 17
+listo: /home/smax/resultados.json

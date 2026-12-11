@@ -1,0 +1,715 @@
+{
+ "semilla": 2026,
+ "cargas": {
+  "sobrescribir": {
+   "comandos": [
+    "echo despues > a",
+    "echo otra vez > a"
+   ],
+   "preparacion": [
+    "echo antes > a"
+   ],
+   "escrituras": 53,
+   "transacciones": 8,
+   "omitidas": 0,
+   "bloques_por_tx": [
+    2,
+    3,
+    2,
+    2,
+    3,
+    2,
+    2,
+    2
+   ],
+   "estados": 213,
+   "imagenes_distintas": 190,
+   "resultados": {
+    "control": {
+     "CORRECTO": 88
+    },
+    "G1": {
+     "CORRUPTO": 14,
+     "MAL_SIN_SENALES": 10,
+     "NO_ARRANCA": 4,
+     "CORRECTO": 4
+    },
+    "G2": {
+     "CORRUPTO": 12,
+     "CORRECTO": 14,
+     "MAL_SIN_SENALES": 6
+    },
+    "G3": {
+     "COMMIT_PERDIDO": 14,
+     "CORRUPTO": 12,
+     "MAL_SIN_SENALES": 6
+    },
+    "G4": {
+     "CORRUPTO": 10,
+     "NO_ARRANCA": 8,
+     "CORRECTO": 4,
+     "MAL_SIN_SENALES": 7
+    }
+   },
+   "invariantes": {
+    "control": {},
+    "G1": {
+     "usado_marcado_libre": 14
+    },
+    "G2": {
+     "usado_marcado_libre": 6,
+     "bloque_perdido": 6
+    },
+    "G3": {
+     "usado_marcado_libre": 6,
+     "bloque_perdido": 6
+    },
+    "G4": {
+     "bloque_perdido": 6,
+     "usado_marcado_libre": 4
+    }
+   },
+   "un_bloque": {
+    "G1": [
+     16,
+     18
+    ],
+    "G2": [
+     12,
+     18
+    ],
+    "G3": [
+     18,
+     18
+    ],
+    "G4": [
+     12,
+     16
+    ]
+   },
+   "desviacion_minima": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "G4": 1
+   },
+   "panicos": {
+    "panic: ilock: no type": 12
+   }
+  },
+  "directorios": {
+   "comandos": [
+    "mkdir x",
+    "mkdir x/y",
+    "rm x/y",
+    "rm x"
+   ],
+   "preparacion": [],
+   "escrituras": 41,
+   "transacciones": 4,
+   "omitidas": 0,
+   "bloques_por_tx": [
+    5,
+    4,
+    3,
+    4
+   ],
+   "estados": 389,
+   "imagenes_distintas": 386,
+   "resultados": {
+    "control": {
+     "CORRECTO": 148
+    },
+    "G1": {
+     "NO_ARRANCA": 42,
+     "CORRUPTO": 24,
+     "CORRECTO": 2
+    },
+    "G2": {
+     "CORRUPTO": 60,
+     "CORRECTO": 8
+    },
+    "G3": {
+     "COMMIT_PERDIDO": 8,
+     "CORRUPTO": 60
+    },
+    "G4": {
+     "CORRUPTO": 16,
+     "NO_ARRANCA": 20,
+     "CORRECTO": 1
+    }
+   },
+   "invariantes": {
+    "control": {},
+    "G1": {
+     "bloque_perdido": 10,
+     "entrada_a_inodo_libre": 6,
+     "nlink": 8,
+     "usado_marcado_libre": 11,
+     "punto_mal": 14,
+     "inodo_huerfano": 4
+    },
+    "G2": {
+     "inodo_huerfano": 18,
+     "usado_marcado_libre": 18,
+     "bloque_perdido": 18,
+     "entrada_a_inodo_libre": 14,
+     "nlink": 30,
+     "punto_mal": 6
+    },
+    "G3": {
+     "inodo_huerfano": 18,
+     "usado_marcado_libre": 18,
+     "bloque_perdido": 18,
+     "entrada_a_inodo_libre": 14,
+     "nlink": 30,
+     "punto_mal": 6
+    },
+    "G4": {
+     "inodo_huerfano": 4,
+     "nlink": 8,
+     "usado_marcado_libre": 8,
+     "bloque_perdido": 8,
+     "punto_mal": 10,
+     "entrada_a_inodo_libre": 2
+    }
+   },
+   "un_bloque": {
+    "G1": [
+     16,
+     16
+    ],
+    "G2": [
+     13,
+     16
+    ],
+    "G3": [
+     16,
+     16
+    ],
+    "G4": [
+     10,
+     11
+    ]
+   },
+   "desviacion_minima": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "G4": 1
+   },
+   "panicos": {
+    "panic: ilock: no type": 22,
+    "panic: exec": 28,
+    "panic: virtio_disk_intr status": 4,
+    "se cuelga": 8
+   }
+  },
+  "enlaces": {
+   "comandos": [
+    "rm a",
+    "rm b"
+   ],
+   "preparacion": [
+    "echo uno > a",
+    "ln a b"
+   ],
+   "escrituras": 19,
+   "transacciones": 2,
+   "omitidas": 0,
+   "bloques_por_tx": [
+    3,
+    4
+   ],
+   "estados": 131,
+   "imagenes_distintas": 70,
+   "resultados": {
+    "control": {
+     "CORRECTO": 50
+    },
+    "G1": {
+     "NO_ARRANCA": 7,
+     "CORRUPTO": 14,
+     "CORRECTO": 1
+    },
+    "G2": {
+     "CORRUPTO": 16,
+     "CORRECTO": 6
+    },
+    "G3": {
+     "COMMIT_PERDIDO": 4,
+     "CORRUPTO": 16,
+     "CORRECTO": 2
+    },
+    "G4": {
+     "CORRUPTO": 12,
+     "CORRECTO": 3
+    }
+   },
+   "invariantes": {
+    "control": {},
+    "G1": {
+     "usado_marcado_libre": 12,
+     "inodo_huerfano": 4,
+     "entrada_a_inodo_libre": 4
+    },
+    "G2": {
+     "nlink": 4,
+     "inodo_huerfano": 4,
+     "bloque_perdido": 4,
+     "entrada_a_inodo_libre": 4,
+     "usado_marcado_libre": 4
+    },
+    "G3": {
+     "nlink": 4,
+     "inodo_huerfano": 4,
+     "bloque_perdido": 4,
+     "entrada_a_inodo_libre": 4,
+     "usado_marcado_libre": 4
+    },
+    "G4": {
+     "inodo_huerfano": 4,
+     "bloque_perdido": 8,
+     "entrada_a_inodo_libre": 4
+    }
+   },
+   "un_bloque": {
+    "G1": [
+     6,
+     7
+    ],
+    "G2": [
+     5,
+     7
+    ],
+    "G3": [
+     5,
+     7
+    ],
+    "G4": [
+     2,
+     4
+    ]
+   },
+   "desviacion_minima": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "G4": 1
+   },
+   "panicos": {
+    "panic: virtio_disk_intr status": 4,
+    "panic: exec": 2,
+    "se cuelga": 1
+   }
+  },
+  "archivo_grande": {
+   "comandos": [
+    "cat README README README README README README > g"
+   ],
+   "preparacion": [],
+   "escrituras": 249,
+   "transacciones": 31,
+   "omitidas": 0,
+   "bloques_por_tx": [
+    3,
+    3,
+    2,
+    3,
+    2,
+    3,
+    2,
+    4,
+    2,
+    4,
+    2,
+    4,
+    2,
+    4,
+    2,
+    4,
+    2,
+    4,
+    2,
+    4,
+    2,
+    4,
+    2,
+    4,
+    2,
+    2,
+    5,
+    2,
+    5,
+    2,
+    5
+   ],
+   "estados": 1892,
+   "imagenes_distintas": 1830,
+   "resultados": {
+    "control": {
+     "CORRECTO": 695
+    },
+    "G1": {
+     "CORRECTO": 5,
+     "CORRUPTO": 178,
+     "NO_ARRANCA": 56,
+     "MAL_SIN_SENALES": 62
+    },
+    "G2": {
+     "CORRUPTO": 148,
+     "CORRECTO": 99,
+     "MAL_SIN_SENALES": 54
+    },
+    "G3": {
+     "COMMIT_PERDIDO": 98,
+     "CORRUPTO": 148,
+     "CORRECTO": 1,
+     "MAL_SIN_SENALES": 54
+    },
+    "G4": {
+     "NO_ARRANCA": 135,
+     "CORRUPTO": 28,
+     "MAL_SIN_SENALES": 20,
+     "CORRECTO": 111
+    }
+   },
+   "invariantes": {
+    "control": {},
+    "G1": {
+     "inodo_huerfano": 2,
+     "entrada_a_inodo_libre": 2,
+     "bloque_perdido": 174,
+     "usado_marcado_libre": 118,
+     "puntero_fuera": 24,
+     "tamano_sin_bloques": 24,
+     "bloque_doble": 16
+    },
+    "G2": {
+     "inodo_huerfano": 2,
+     "entrada_a_inodo_libre": 2,
+     "bloque_perdido": 70,
+     "usado_marcado_libre": 66,
+     "tamano_sin_bloques": 24
+    },
+    "G3": {
+     "inodo_huerfano": 2,
+     "entrada_a_inodo_libre": 2,
+     "bloque_perdido": 70,
+     "usado_marcado_libre": 66,
+     "tamano_sin_bloques": 24
+    },
+    "G4": {
+     "bloque_perdido": 28,
+     "usado_marcado_libre": 28
+    }
+   },
+   "un_bloque": {
+    "G1": [
+     91,
+     93
+    ],
+    "G2": [
+     49,
+     93
+    ],
+    "G3": [
+     92,
+     93
+    ],
+    "G4": [
+     48,
+     90
+    ]
+   },
+   "desviacion_minima": {
+    "G1": 1,
+    "G2": 1,
+    "G3": 1,
+    "G4": 1
+   },
+   "panicos": {
+    "panic: ilock: no type": 173,
+    "panic: exec": 6,
+    "se cuelga": 4,
+    "panic: virtio_disk_intr status": 8
+   }
+  }
+ },
+ "ejemplos": {
+  "G1": {
+   "carga": "sobrescribir",
+   "transaccion": 3,
+   "bloque": 4,
+   "zona": "log (posicion 1)",
+   "clase": "NO_ARRANCA",
+   "violaciones": []
+  },
+  "G2": {
+   "carga": "sobrescribir",
+   "transaccion": 1,
+   "bloque": 46,
+   "zona": "bitmap",
+   "clase": "CORRUPTO",
+   "violaciones": [
+    "usado_marcado_libre"
+   ]
+  },
+  "G3": {
+   "carga": "sobrescribir",
+   "transaccion": 1,
+   "bloque": 34,
+   "zona": "bloque de inodos",
+   "clase": "CORRUPTO",
+   "violaciones": [
+    "usado_marcado_libre"
+   ]
+  },
+  "G4": {
+   "carga": "sobrescribir",
+   "transaccion": 1,
+   "bloque": 4,
+   "zona": "log (posicion 1)",
+   "clase": "NO_ARRANCA",
+   "violaciones": []
+  }
+ },
+ "validacion": {
+  "tipo": true,
+  "puntero_fuera": true,
+  "bloque_doble": true,
+  "tamano_sin_bloques": true,
+  "bloque_perdido": true,
+  "usado_marcado_libre": true,
+  "punto_mal": true,
+  "entrada_a_inodo_libre": true,
+  "inodo_huerfano": true,
+  "nlink": true,
+  "contenido_cambiado": true
+ },
+ "caidas": {
+  "comandos": [
+   "echo uno > a",
+   "mkdir d",
+   "echo dos > d/b",
+   "ln a c",
+   "rm a",
+   "cat README README README > g",
+   "rm d/b",
+   "rm d"
+  ],
+  "transacciones": 27,
+  "casos": [
+   {
+    "bloques_en_log": 0,
+    "arranca": true,
+    "violaciones": [],
+    "estado_valido": true,
+    "en_transaccion": 3
+   },
+   {
+    "bloques_en_log": 0,
+    "arranca": true,
+    "violaciones": [],
+    "estado_valido": true,
+    "en_transaccion": 14
+   },
+   {
+    "bloques_en_log": 2,
+    "arranca": true,
+    "violaciones": [],
+    "estado_valido": true,
+    "en_transaccion": 12
+   },
+   {
+    "bloques_en_log": 0,
+    "arranca": true,
+    "violaciones": [],
+    "estado_valido": true,
+    "en_transaccion": 27
+   },
+   {
+    "bloques_en_log": 0,
+    "arranca": true,
+    "violaciones": [],
+    "estado_valido": true,
+    "en_transaccion": 3
+   },
+   {
+    "bloques_en_log": 0,
+    "arranca": true,
+    "violaciones": [],
+    "estado_valido": true,
+    "en_transaccion": 5
+   },
+   {
+    "bloques_en_log": 0,
+    "arranca": true,
+    "violaciones": [],
+    "estado_valido": true,
+    "en_transaccion": 21
+   },
+   {
+    "bloques_en_log": 2,
+    "arranca": true,
+    "violaciones": [],
+    "estado_valido": true,
+    "en_transaccion": 18
+   },
+   {
+    "bloques_en_log": 3,
+    "arranca": true,
+    "violaciones": [],
+    "estado_valido": true,
+    "en_transaccion": 26
+   },
+   {
+    "bloques_en_log": 2,
+    "arranca": true,
+    "violaciones": [],
+    "estado_valido": true,
+    "en_transaccion": 16
+   },
+   {
+    "bloques_en_log": 2,
+    "arranca": true,
+    "violaciones": [],
+    "estado_valido": true,
+    "en_transaccion": 24
+   },
+   {
+    "bloques_en_log": 0,
+    "arranca": true,
+    "violaciones": [],
+    "estado_valido": true,
+    "en_transaccion": 27
+   },
+   {
+    "bloques_en_log": 0,
+    "arranca": true,
+    "violaciones": [],
+    "estado_valido": true,
+    "en_transaccion": 26
+   },
+   {
+    "bloques_en_log": 2,
+    "arranca": true,
+    "violaciones": [],
+    "estado_valido": true,
+    "en_transaccion": 20
+   },
+   {
+    "bloques_en_log": 0,
+    "arranca": true,
+    "violaciones": [],
+    "estado_valido": true,
+    "en_transaccion": 6
+   },
+   {
+    "bloques_en_log": 0,
+    "arranca": true,
+    "violaciones": [],
+    "estado_valido": true,
+    "en_transaccion": 20
+   },
+   {
+    "bloques_en_log": 0,
+    "arranca": true,
+    "violaciones": [],
+    "estado_valido": true,
+    "en_transaccion": 3
+   },
+   {
+    "bloques_en_log": 0,
+    "arranca": true,
+    "violaciones": [],
+    "estado_valido": true,
+    "en_transaccion": 27
+   },
+   {
+    "bloques_en_log": 0,
+    "arranca": true,
+    "violaciones": [],
+    "estado_valido": true,
+    "en_transaccion": 10
+   },
+   {
+    "bloques_en_log": 0,
+    "arranca": true,
+    "violaciones": [],
+    "estado_valido": true,
+    "en_transaccion": 27
+   },
+   {
+    "bloques_en_log": 2,
+    "arranca": true,
+    "violaciones": [],
+    "estado_valido": true,
+    "en_transaccion": 24
+   },
+   {
+    "bloques_en_log": 0,
+    "arranca": true,
+    "violaciones": [],
+    "estado_valido": true,
+    "en_transaccion": 25
+   },
+   {
+    "bloques_en_log": 0,
+    "arranca": true,
+    "violaciones": [],
+    "estado_valido": true,
+    "en_transaccion": 4
+   },
+   {
+    "bloques_en_log": 0,
+    "arranca": true,
+    "violaciones": [],
+    "estado_valido": true,
+    "en_transaccion": 6
+   },
+   {
+    "bloques_en_log": 0,
+    "arranca": true,
+    "violaciones": [],
+    "estado_valido": true,
+    "en_transaccion": 27
+   },
+   {
+    "bloques_en_log": 0,
+    "arranca": true,
+    "violaciones": [],
+    "estado_valido": true,
+    "en_transaccion": 27
+   },
+   {
+    "bloques_en_log": 0,
+    "arranca": true,
+    "violaciones": [],
+    "estado_valido": true,
+    "en_transaccion": 26
+   },
+   {
+    "bloques_en_log": 0,
+    "arranca": true,
+    "violaciones": [],
+    "estado_valido": true,
+    "en_transaccion": 27
+   },
+   {
+    "bloques_en_log": 0,
+    "arranca": true,
+    "violaciones": [],
+    "estado_valido": true,
+    "en_transaccion": 13
+   },
+   {
+    "bloques_en_log": 0,
+    "arranca": true,
+    "violaciones": [],
+    "estado_valido": true,
+    "en_transaccion": 1
+   }
+  ]
+ }
+}

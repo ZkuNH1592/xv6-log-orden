@@ -1,0 +1,29 @@
+trabajando en /tmp/tmpxdd8wrzm
+sobrescribir    original puntos   52 {'CORRECTO': 52}
+sobrescribir    M1       puntos   52 {'CORRUPTO': 6, 'CORRECTO': 38, 'MAL_SIN_SENALES': 4, 'NO_ARRANCA': 4}
+sobrescribir    M2       puntos   52 {'CORRECTO': 46, 'CORRUPTO': 6}
+sobrescribir    M3       puntos   52 {'CORRECTO': 34, 'COMMIT_PERDIDO': 12, 'CORRUPTO': 6}
+sobrescribir    M4       puntos   44 {'CORRECTO': 32, 'CORRUPTO': 7, 'NO_ARRANCA': 4, 'MAL_SIN_SENALES': 1}
+directorios     original puntos   40 {'CORRECTO': 40}
+directorios     M1       puntos   40 {'NO_ARRANCA': 10, 'CORRECTO': 24, 'CORRUPTO': 6}
+directorios     M2       puntos   40 {'CORRECTO': 28, 'CORRUPTO': 12}
+directorios     M3       puntos   40 {'CORRECTO': 24, 'COMMIT_PERDIDO': 4, 'CORRUPTO': 12}
+directorios     M4       puntos   36 {'CORRECTO': 25, 'CORRUPTO': 4, 'NO_ARRANCA': 7}
+enlaces         original puntos   18 {'CORRECTO': 18}
+enlaces         M1       puntos   18 {'NO_ARRANCA': 3, 'CORRECTO': 11, 'CORRUPTO': 4}
+enlaces         M2       puntos   18 {'CORRECTO': 13, 'CORRUPTO': 5}
+enlaces         M3       puntos   18 {'CORRECTO': 11, 'COMMIT_PERDIDO': 2, 'CORRUPTO': 5}
+enlaces         M4       puntos   16 {'CORRECTO': 12, 'CORRUPTO': 4}
+archivo_grande  original puntos  248 {'CORRECTO': 248}
+archivo_grande  M1       puntos  248 {'CORRECTO': 159, 'CORRUPTO': 47, 'NO_ARRANCA': 40, 'MAL_SIN_SENALES': 2}
+archivo_grande  M2       puntos  248 {'CORRECTO': 216, 'CORRUPTO': 32}
+archivo_grande  M3       puntos  248 {'CORRECTO': 156, 'COMMIT_PERDIDO': 60, 'CORRUPTO': 32}
+archivo_grande  M4       puntos  217 {'CORRECTO': 141, 'NO_ARRANCA': 46, 'CORRUPTO': 17, 'MAL_SIN_SENALES': 13}
+
+TOTAL
+original puntos 358 {'CORRECTO': 358}  imagenes: control 358, condicion 0, ninguna 0
+M1       puntos 358 {'CORRUPTO': 63, 'CORRECTO': 232, 'MAL_SIN_SENALES': 6, 'NO_ARRANCA': 57}  imagenes: control 228, condicion 130, ninguna 0
+M2       puntos 358 {'CORRECTO': 303, 'CORRUPTO': 55}  imagenes: control 229, condicion 129, ninguna 0
+M3       puntos 358 {'CORRECTO': 225, 'COMMIT_PERDIDO': 78, 'CORRUPTO': 55}  imagenes: control 229, condicion 129, ninguna 0
+M4       puntos 313 {'CORRECTO': 210, 'CORRUPTO': 32, 'NO_ARRANCA': 57, 'MAL_SIN_SENALES': 14}  imagenes: control 195, condicion 118, ninguna 0
+listo: /home/smax/mutantes.json

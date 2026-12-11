@@ -1,0 +1,157 @@
+{
+ "original": {
+  "puntos": 358,
+  "resultados": {
+   "CORRECTO": 358
+  },
+  "por_carga": {
+   "sobrescribir": {
+    "CORRECTO": 52
+   },
+   "directorios": {
+    "CORRECTO": 40
+   },
+   "enlaces": {
+    "CORRECTO": 18
+   },
+   "archivo_grande": {
+    "CORRECTO": 248
+   }
+  },
+  "en_control": 358,
+  "en_su_condicion": 0,
+  "en_ninguna": 0
+ },
+ "M1": {
+  "puntos": 358,
+  "resultados": {
+   "CORRUPTO": 63,
+   "CORRECTO": 232,
+   "MAL_SIN_SENALES": 6,
+   "NO_ARRANCA": 57
+  },
+  "por_carga": {
+   "sobrescribir": {
+    "CORRUPTO": 6,
+    "CORRECTO": 38,
+    "MAL_SIN_SENALES": 4,
+    "NO_ARRANCA": 4
+   },
+   "directorios": {
+    "NO_ARRANCA": 10,
+    "CORRECTO": 24,
+    "CORRUPTO": 6
+   },
+   "enlaces": {
+    "NO_ARRANCA": 3,
+    "CORRECTO": 11,
+    "CORRUPTO": 4
+   },
+   "archivo_grande": {
+    "CORRECTO": 159,
+    "CORRUPTO": 47,
+    "NO_ARRANCA": 40,
+    "MAL_SIN_SENALES": 2
+   }
+  },
+  "en_control": 228,
+  "en_su_condicion": 130,
+  "en_ninguna": 0
+ },
+ "M2": {
+  "puntos": 358,
+  "resultados": {
+   "CORRECTO": 303,
+   "CORRUPTO": 55
+  },
+  "por_carga": {
+   "sobrescribir": {
+    "CORRECTO": 46,
+    "CORRUPTO": 6
+   },
+   "directorios": {
+    "CORRECTO": 28,
+    "CORRUPTO": 12
+   },
+   "enlaces": {
+    "CORRECTO": 13,
+    "CORRUPTO": 5
+   },
+   "archivo_grande": {
+    "CORRECTO": 216,
+    "CORRUPTO": 32
+   }
+  },
+  "en_control": 229,
+  "en_su_condicion": 129,
+  "en_ninguna": 0
+ },
+ "M3": {
+  "puntos": 358,
+  "resultados": {
+   "CORRECTO": 225,
+   "COMMIT_PERDIDO": 78,
+   "CORRUPTO": 55
+  },
+  "por_carga": {
+   "sobrescribir": {
+    "CORRECTO": 34,
+    "COMMIT_PERDIDO": 12,
+    "CORRUPTO": 6
+   },
+   "directorios": {
+    "CORRECTO": 24,
+    "COMMIT_PERDIDO": 4,
+    "CORRUPTO": 12
+   },
+   "enlaces": {
+    "CORRECTO": 11,
+    "COMMIT_PERDIDO": 2,
+    "CORRUPTO": 5
+   },
+   "archivo_grande": {
+    "CORRECTO": 156,
+    "COMMIT_PERDIDO": 60,
+    "CORRUPTO": 32
+   }
+  },
+  "en_control": 229,
+  "en_su_condicion": 129,
+  "en_ninguna": 0
+ },
+ "M4": {
+  "puntos": 313,
+  "resultados": {
+   "CORRECTO": 210,
+   "CORRUPTO": 32,
+   "NO_ARRANCA": 57,
+   "MAL_SIN_SENALES": 14
+  },
+  "por_carga": {
+   "sobrescribir": {
+    "CORRECTO": 32,
+    "CORRUPTO": 7,
+    "NO_ARRANCA": 4,
+    "MAL_SIN_SENALES": 1
+   },
+   "directorios": {
+    "CORRECTO": 25,
+    "CORRUPTO": 4,
+    "NO_ARRANCA": 7
+   },
+   "enlaces": {
+    "CORRECTO": 12,
+    "CORRUPTO": 4
+   },
+   "archivo_grande": {
+    "CORRECTO": 141,
+    "NO_ARRANCA": 46,
+    "CORRUPTO": 17,
+    "MAL_SIN_SENALES": 13
+   }
+  },
+  "en_control": 195,
+  "en_su_condicion": 118,
+  "en_ninguna": 0
+ }
+}
